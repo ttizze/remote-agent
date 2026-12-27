@@ -24,7 +24,7 @@ tracing.workspace = true
 tokio.workspace = true
 tokio-util = { workspace = true, features = ["rt"] }
 async-channel = "2"
-async-task = "=4.7.1"
+async-task = "=4.8.0"
 dispatch2 = "=0.3.1"
 futures-util.workspace = true
 base64.workspace = true
